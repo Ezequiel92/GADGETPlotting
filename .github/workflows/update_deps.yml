@@ -37,7 +37,7 @@ jobs:
         env:
           JULIA_PKG_SERVER: ""
       - run: julia --color=yes -e 'import Pkg; Pkg.Registry.update()'
-      - run: julia --color=yes --project=@. -e 'import Pkg; Pkg.instantiate'
+      - run: julia --color=yes --project=@. -e 'import Pkg; Pkg.instantiate()'
       - run: julia --color=yes --project=@. -e 'import Pkg; Pkg.update()'
       - run: git status
       - uses: actions/upload-artifact@v7
